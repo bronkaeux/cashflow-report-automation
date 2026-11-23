@@ -8,10 +8,10 @@ commissions are handled, and empty rows are left for manual entries.
 ## Why this project exists
 
 It is based on a real task from my work as a finance manager: preparing the
-monthly cash-flow report ("Движение денежных средств") from up to 4-5 bank
-statements. Doing it by hand (consolidating the statements, formatting them,
-assigning every line to an article of income or expense) took about 8 hours
-per period. I automated it with pandas.
+monthly cash-flow report from up to 4-5 bank statements. Doing it by hand (consolidating the statements, formatting them,
+assigning every line to an article of income or expense) took between 4 and
+12 hours per period, depending on the volume of the statements. I automated
+it with pandas.
 
 **All names, tax numbers and amounts in this repository are fictional.** The
 demo statements follow the layout of the real exports, but their content is
@@ -107,7 +107,7 @@ Python, pandas, NumPy, openpyxl, Jupyter.
 
 ---
 
-## Кратко по-русски
+## Краткое описание проекта
 
 Проект автоматизирует ежемесячный отчёт «Движение денежных средств»: из
 нескольких банковских выписок (два счёта Альфа-банка и один счёт Сбербанка)
@@ -115,8 +115,8 @@ Python, pandas, NumPy, openpyxl, Jupyter.
 ноутбук объединяет результаты. Каждая строка относится к статье доходов или
 расходов по справочнику контрагентов, внутренние переводы и комиссии банка
 обрабатываются по правилам, а для ручного ввода (отчёты МОЛ, кассовый журнал)
-после каждой даты оставляются 8 пустых строк. Вручную на это уходило около
-8 часов за период.
+после каждой даты оставляются 8 пустых строк. Вручную на это уходило от 4 до
+12 часов за период, в зависимости от объёма выписок.
 
 Все названия, ИНН и суммы в репозитории вымышленные. Запуск: `pip install -r
 requirements.txt`, затем по очереди четыре ноутбука из `notebooks/` (на вопрос
