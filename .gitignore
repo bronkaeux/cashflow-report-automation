@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# IDE
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Data: working folders never go to Git
+data/raw/
+data/private/
+data/processed/
+*.xlsx
+*.xls
+*.csv
+
+# ...except the demo data
+!data/sample/
+!data/sample/*.csv
+!data/sample/*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
